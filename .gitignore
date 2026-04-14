@@ -1,0 +1,42 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# メモリダンプやクラッシュレポート
+*.stackdump
+
+# Visual Studio / Rider / VS Code が生成する一時ファイル
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svclog
+*.pdb
+*.opendb
+*.db
+*.IDB
+*.VC.db
+*.VC.opendb
+
+# OS固有のゴミファイル
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Unity WebGLビルドのバックアップなど
+Assets/AssetStoreTools*
+
+# 自分で作成したビルドフォルダ（もし名前を決めているなら追記）
+/[Bb]in/
